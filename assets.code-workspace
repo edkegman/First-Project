@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"name": "assets",
+			"path": "../../New folder/davidbr4gg.github.io-master/assets"
+		},
+		{
+			"name": "EPortfolio",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "EPortfolio",
+		"liveServer.settings.port": 5502
+	}
+}
